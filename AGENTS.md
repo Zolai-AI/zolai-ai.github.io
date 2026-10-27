@@ -17,3 +17,8 @@ Public-facing static site. Not a code repo; no tests, no API, no Python package.
 For page/section/layout design, color systems, typography, responsive, and design QA,
 use the installed `web-design-master` skill at `~/.agents/skills/web-design-master`
 (+ `ui-ux-pro-max`, `design-system`, `ui-styling`).
+
+## Secret Hygiene (repo-specific)
+
+- This org-profile repo is 100% public: workflow tokens come from GitHub Secrets (`${{ secrets.* }}`), never literal values in workflow YAML, README, or profile content.
+- Canonical rules: workspace-root `AGENTS.md` § Secret Hygiene. Full procedure: `../context/code-standards.md` § Secret Hygiene — Prevention. Staged-change scan gate: `secret-scan` subagent; checklist: `secret-hygiene` skill. Do not duplicate that block here.
