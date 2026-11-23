@@ -1,0 +1,44 @@
+project:
+  name: zolai-ai.github.io
+  slug: zolai-ai.github.io
+  display_name: zolai-ai.github.io
+  type: web
+  category: org-site
+  owner: Zolai-AI
+
+  description: >
+    GitHub Pages org site.
+
+version:
+  current: 0.1.0
+  channel: dev
+  release_name: genesis
+  build_number: 001
+
+lifecycle:
+  stage: development
+  status: active
+  started: 2024-01-01
+  updated: 2026-11-23
+
+repository:
+  url: git@github.com:Zolai-AI/zolai-ai.github.io.git
+  branch: main
+  provider: github
+  visibility: public
+
+stack:
+  languages:
+    - html
+    - css
+    - javascript
+  frameworks:
+    - none
+  package_manager: none
+  runtime: none
+
+ai:
+  assistant: cursor
+  context_dir: context/
+  entry_point: AGENTS.md
+  rules: []
