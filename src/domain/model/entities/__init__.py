@@ -1,0 +1,1 @@
+"""Domain entities.\n\nEntities are domain objects with identity that persist across time.\n"""
